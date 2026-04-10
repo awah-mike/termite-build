@@ -1,0 +1,6 @@
+__pycache__/
+*.pkl
+*.png
+*.gif
+*.pyc
+.DS_Store
